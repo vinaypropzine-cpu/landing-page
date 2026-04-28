@@ -1,9 +1,9 @@
 import Link from "next/link";
 
 const footerLinks = {
-  Product: ["Token Engine", "Lifecycle", "Custodian", "Cap Table"],
-  Vision: ["Decentralization", "Diversification", "Democratization"],
-  Company: ["About Us", "Careers", "Press", "Contact"],
+  Product: ["Token Engine", "Lifecycle Engine", "Financial Engine", ],
+  Vision: ["Disintermediation", "Diversification", "Democratization"],
+  Company: ["About Us", "Careers", "Contact"],
 };
 
 export default function Footer() {
